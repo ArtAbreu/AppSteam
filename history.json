@@ -1,0 +1,2580 @@
+{
+  "76561197995757240": {
+    "success": true,
+    "date": "01/10/2025, 20:29:20",
+    "timestamp": 1759361360156,
+    "reason": "Processado: Profile is private"
+  },
+  "76561198006932826": {
+    "success": true,
+    "date": "01/10/2025, 20:12:46"
+  },
+  "76561198008967088": {
+    "success": true,
+    "date": "01/10/2025, 20:12:47"
+  },
+  "76561198020267933": {
+    "success": true,
+    "date": "01/10/2025, 20:12:48"
+  },
+  "76561198028361429": {
+    "success": true,
+    "date": "01/10/2025, 20:12:50"
+  },
+  "76561198030449111": {
+    "success": true,
+    "date": "01/10/2025, 20:29:20",
+    "timestamp": 1759361360156,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198040688295": {
+    "success": true,
+    "date": "01/10/2025, 20:29:20",
+    "timestamp": 1759361360156,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561197962389569": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561197962547907": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: VAC Ban detectado.",
+    "data": {
+      "steamId": "76561197962547907",
+      "realName": "Xxx",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561197963587456": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561197963587456",
+      "realName": "DANADÃO",
+      "totalValueBRL": 13.965,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561197963671791": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561197963813793": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561197963983748": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561197964638101": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: Profile is private"
+  },
+  "76561197966848312": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: VAC Ban detectado.",
+    "data": {
+      "steamId": "76561197966848312",
+      "realName": "IM-mall",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561197968458054": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561197968458054",
+      "realName": "landic",
+      "totalValueBRL": 45.465,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561197968571499": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: VAC Ban detectado.",
+    "data": {
+      "steamId": "76561197968571499",
+      "realName": "L10",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561197968600795": {
+    "success": true,
+    "date": "01/10/2025, 20:31:17",
+    "timestamp": 1759361477793,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561197976328454": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561197994497055": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Could not calculate steam inventory value"
+  },
+  "76561197996705600": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198019548344": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Profile is private"
+  },
+  "76561198027388205": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198037427507": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198060633924": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198064825903": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198067316308": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198068915360": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198076446982": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198078314432": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198079278403": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198080775416": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198084964042": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198092456518": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198094732703": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198096100772": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198098709270": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198099479305": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198102477148": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198103499665": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198103756380": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198108055626": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198115168853": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198116947562": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198117925499": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198121616252": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198123472875": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198129961774": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198131378750": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198132184725": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198132461864": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198132478776": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198135657387": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198138926422": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198139666257": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198141203965": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198141521452": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198143637122": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198144196392": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198147339165": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198147686283": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198148101261": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198151798385": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198154162238": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198154914102": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198155556112": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198157278939": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198166084984": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198169280141": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198170381049": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198176568015": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198180226210": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198180380142": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198193967785": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198197826767": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198200138439": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198201490953": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198205067461": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198207442813": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198208727243": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198211750193": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198213336191": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: VAC Ban detectado.",
+    "data": {
+      "steamId": "76561198213336191",
+      "realName": "liu",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198214249659": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198243416694": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198246556636": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198249238136": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198250695832": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198256600679": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198258597151": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198260046644": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198261846847": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198261888928": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198262308600": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198263863471": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198264111093": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198268982311": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198273587771": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198274767619": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198277462063": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198282522153": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198282944708": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198283229753": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198285682566": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198286032330": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198288850496": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198291111597": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198293473376": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198295551221": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198295930348": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198300479470": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198300786614": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198300953464": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198301713031": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198307564465": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198309182516": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198310016797": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198311246876": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198311475864": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198311917909": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198312058152": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198313454085": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198313867891": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198315029228": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198316505147": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198317235538": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198317301838": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198319065849": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198320887912": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198320929897": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198321051116": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198323225517": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198324225939": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198324837907": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198325581770": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198327983108": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198328772473": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198329877319": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198332505094": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198332529809": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198332999491": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198333286656": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198333884039": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198335659634": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198335833961": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198336324149": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198336487008": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198337624726": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198338278973": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198338771697": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198343932686": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198344051458": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198344456588": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198344998511": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198345947982": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198347690725": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198348785058": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198349127368": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198349127368",
+      "realName": "Novakyy",
+      "totalValueBRL": 868.77,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198349380937": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198350221767": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198350221767",
+      "realName": "17 na régua ta bom?",
+      "totalValueBRL": 41.3175,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198352223795": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: VAC Ban detectado.",
+    "data": {
+      "steamId": "76561198352223795",
+      "realName": "DG",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198353307220": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198353550992": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198353579035": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198353779355": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198353779355",
+      "realName": "TONI VSL",
+      "totalValueBRL": 57.75,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198354304747": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198354360084": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198354417534": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198354870815": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198355209231": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198355714285": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198356777682": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198357082909": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198358868948": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198359584774": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198360195050": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198361640134": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198361775529": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198362281484": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198362335050": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198364380291": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198364471596": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198365456049": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198365794440": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198366021223": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198367544763": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198367991122": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198368325297": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198368452668": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198373058824": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198374667887": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198374874363": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198386785108": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198387486007": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198398162379": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198400731311": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198401466404": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198402404992": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198421460067": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198421887055": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198422170866": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198422389757": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198423190852": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198433070535": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198433507439": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198438462582": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561198445654390": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198446770909": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198449400894": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198798112072": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198811113603": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198811113603",
+      "realName": "Emidezz <>",
+      "totalValueBRL": 682.395,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198828249384": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198853144983": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198868129593": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198871354948": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198878682414": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198963451370": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561198983611273": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561199040066391": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561199143106439": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561199177369142": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561199311180581": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561199466617002": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561199480014610": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561199500027121": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561199543685218": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar bans."
+  },
+  "76561199554351016": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Erro de rede ao buscar nome."
+  },
+  "76561199579815222": {
+    "success": true,
+    "date": "01/10/2025, 22:59:09",
+    "timestamp": 1759370349382,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198346537243": {
+    "success": true,
+    "date": "01/10/2025, 23:13:55",
+    "timestamp": 1759371235794,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198346537243",
+      "realName": "É O BADAS",
+      "totalValueBRL": 2488.7625000000003,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198175326466": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198175326466",
+      "realName": "KUKAbeludo",
+      "totalValueBRL": 588.21,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198196008811": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198196008811",
+      "realName": "^1fireco^1",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198219973375": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198219973375",
+      "realName": "Kraft",
+      "totalValueBRL": 59.0625,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198246544378": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198246544378",
+      "realName": "LuisinSF",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 1,
+      "casesPercentage": 0
+    }
+  },
+  "76561198261715982": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198261715982",
+      "realName": "RgO",
+      "totalValueBRL": 0,
+      "vacBanned": false,
+      "gameBans": 1,
+      "casesPercentage": 0
+    }
+  },
+  "76561198272233626": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198274484250": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198281098374": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198281098374",
+      "realName": "* Lugin",
+      "totalValueBRL": 1808.835,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198285069562": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198285069562",
+      "realName": "LUC4S",
+      "totalValueBRL": 145.4775,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198287399279": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198287399279",
+      "realName": "ARTWesleyBR",
+      "totalValueBRL": 10.71,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198294705821": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198300355633": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198300560946": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198300560946",
+      "realName": "INK",
+      "totalValueBRL": 1715.9099999999999,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198300744768": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198300744768",
+      "realName": "Merkii",
+      "totalValueBRL": 1.1025,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198311816686": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198311816686",
+      "realName": "rauf",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198320162636": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198320297555": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198320603124": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198320603124",
+      "realName": "Eduardo JR",
+      "totalValueBRL": 0.1575,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198322339027": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198323469179": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198323469179",
+      "realName": "nt",
+      "totalValueBRL": 16.38,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198339933703": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198339933703",
+      "realName": "³³³",
+      "totalValueBRL": 646.0124999999999,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198346685655": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198346685655",
+      "realName": "COLDZERA",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198348430823": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198351062526": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198360288811": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198362876679": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198363513296": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198364626907": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198364626907",
+      "realName": "L0st",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198375177970": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198376353620": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198379218340": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198381857053": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198387323988": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198391736427": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198395132433": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198400778571": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198413361655": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198413907144": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198418505197": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198418505197",
+      "realName": "🩸vɪɴɪ🩸",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198420377189": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198424069733": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198425392041": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198425392041",
+      "realName": "RODRIGO MOLEDO",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198447114274": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198447436341": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198447436341",
+      "realName": "gomes CSGOEmpire.com",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198450924668": {
+    "success": true,
+    "date": "01/10/2025, 23:15:12",
+    "timestamp": 1759371312621,
+    "reason": "Processado: Rate limit exceeded for the IPricing endpoint (Minute limit). You have made 20 out of 20 allowed requests in the last minute. Please slow down and try again shortly."
+  },
+  "76561198068365008": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198068365008",
+      "realName": "Pralarelepípio",
+      "totalValueBRL": 601.86,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198068727221": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198068727221",
+      "realName": "muri",
+      "totalValueBRL": 0.945,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198070838866": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso"
+  },
+  "76561198072001404": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198072001404",
+      "realName": "Bestô FrienDô",
+      "totalValueBRL": 1787.1525000000001,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198072554185": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198072554185",
+      "realName": "TyHex ®",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198074054595": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198074054595",
+      "realName": "ament",
+      "totalValueBRL": 30.66,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198078084388": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Profile is private"
+  },
+  "76561198080184582": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198080184582",
+      "realName": "Suricato",
+      "totalValueBRL": 120.645,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198081738629": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198081738629",
+      "realName": "Cl0dzera",
+      "totalValueBRL": 17.0625,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198081962345": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198081962345",
+      "realName": "mazz0tti",
+      "totalValueBRL": 7.035,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198083224748": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198083224748",
+      "realName": "Braga_Boy",
+      "totalValueBRL": 298.2,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198084899157": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198084899157",
+      "realName": "Suvaqueira",
+      "totalValueBRL": 1.2075,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198092574442": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198094124106": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198094124106",
+      "realName": "⁂Gatinho Mágico⁂",
+      "totalValueBRL": 38.0625,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198104495856": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198106675784": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198106675784",
+      "realName": "ErzEnGel",
+      "totalValueBRL": 10.605,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198107236397": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198124144024": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198124144024",
+      "realName": "Bonitinho da Mamãe",
+      "totalValueBRL": 845.88,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198124317825": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198126524662": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198126524662",
+      "realName": "GaU Gau Rebaixado",
+      "totalValueBRL": 101.9025,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198129626035": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198129626035",
+      "realName": "HallsAlves",
+      "totalValueBRL": 1543.2375,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198130294185": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198130294185",
+      "realName": "wuT",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198134290562": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198137202468": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198137202468",
+      "realName": "Tinhoso",
+      "totalValueBRL": 1.26,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198138524318": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198138524318",
+      "realName": "K1ИG ツ",
+      "totalValueBRL": 124.4775,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198139592590": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198142200352": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198142200352",
+      "realName": "SAYFPRO",
+      "totalValueBRL": 138.915,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198145180876": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198145180876",
+      "realName": "advento igor",
+      "totalValueBRL": 16883.685,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198149054283": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198153147238": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198153147238",
+      "realName": "☢►LeŦs ✟ DaRk ☜☯☞ A",
+      "totalValueBRL": 308.0175,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198153223141": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso"
+  },
+  "76561198153435583": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198153435583",
+      "realName": "Aldair Limoeiro",
+      "totalValueBRL": 21.997500000000002,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198153991361": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198153991361",
+      "realName": "ᵛʰᵘᵍᵍᵒ",
+      "totalValueBRL": 14.91,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198155138646": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Profile is private"
+  },
+  "76561198157974073": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Profile is private"
+  },
+  "76561198158940047": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198160858968": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198170415302": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198170415302",
+      "realName": "Doctor",
+      "totalValueBRL": 204.75,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198171263174": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Profile is private"
+  },
+  "76561198171691933": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198171691933",
+      "realName": "Luccat",
+      "totalValueBRL": 7.6125,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198175852673": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso"
+  },
+  "76561198179156654": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Profile is private"
+  },
+  "76561198187197119": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198188097258": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198188097258",
+      "realName": "Dantti",
+      "totalValueBRL": 373.85249999999996,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198191969962": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198191969962",
+      "realName": "Rapha Skins",
+      "totalValueBRL": 2873.3774999999996,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198198980137": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198198980137",
+      "realName": "✞José✝",
+      "totalValueBRL": 137.9175,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198202226295": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198202226295",
+      "realName": "~Wesley",
+      "totalValueBRL": 395.16749999999996,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198209826967": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198209844912": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198209844912",
+      "realName": "RAUL mamaco",
+      "totalValueBRL": 284.235,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198212777267": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198212777267",
+      "realName": "\"Dead Bones\" Brook",
+      "totalValueBRL": 549.3075,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198214382357": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198214382357",
+      "realName": "LUCAS",
+      "totalValueBRL": 15.4875,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198229763552": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198229763552",
+      "realName": "craque neto",
+      "totalValueBRL": 14.3325,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198243421056": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198243421056",
+      "realName": "Jeque Arabe",
+      "totalValueBRL": 45.99,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198255430627": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198255430627",
+      "realName": "NEGRAEL",
+      "totalValueBRL": 222.075,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198263901243": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198263901243",
+      "realName": "Cactus Jack",
+      "totalValueBRL": 41.6325,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198268694653": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam (Ban) Status 420."
+  },
+  "76561198272035953": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Sucesso no Inventário.",
+    "data": {
+      "steamId": "76561198272035953",
+      "realName": "Nicholas",
+      "totalValueBRL": 5744.9175,
+      "vacBanned": false,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198272042391": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: VAC Ban.",
+    "data": {
+      "steamId": "76561198272042391",
+      "realName": "void",
+      "totalValueBRL": 0,
+      "vacBanned": true,
+      "gameBans": 0,
+      "casesPercentage": 0
+    }
+  },
+  "76561198272678450": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198273436390": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam (Ban) Status 420."
+  },
+  "76561198276495984": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam (Ban) Status 420."
+  },
+  "76561198278660288": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam (Ban) Status 420."
+  },
+  "76561198281437351": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam (Name) Status 420."
+  },
+  "76561198283638444": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam (Name) Status 420."
+  },
+  "76561198285552545": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam returned no items."
+  },
+  "76561198286082079": {
+    "success": true,
+    "date": "01/10/2025, 23:28:41",
+    "timestamp": 1759372121711,
+    "reason": "Processado: Steam (Name) Status 420."
+  }
+}
